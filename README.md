@@ -1,4 +1,4 @@
-# Supervisório de Pressão — ISM Engenharia
+# Supervisório de Pressão — ISM Engeenigering Systems
 
 Projeto demonstrativo de um sistema supervisório de pressão usando uma ESP32 e
 uma tela TFT SPI de 3,5" com resolução de 480 × 320 pixels e controlador
@@ -32,7 +32,7 @@ especificações do módulo utilizado. A ESP32 trabalha com sinais lógicos de
 
 ## Recursos da interface
 
-- Identificação **ISM Engenharia**
+- Identificação **ISM Engeenigering Systems**
 - Crédito **Projeto de Rafael C. Melo**
 - Escala de 0 a 10 bar
 - Indicação numérica e barra proporcional
@@ -82,5 +82,5 @@ o resultado em bar dentro da faixa de 0 a 10.
 
 ## Autor
 
-Projeto de Rafael C. Melo — ISM Engenharia.
+Projeto de Rafael C. Melo — ISM Engeenigering Systems.
 
